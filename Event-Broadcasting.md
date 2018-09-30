@@ -66,7 +66,7 @@ public class Profiler : PersistentSingleton<Profiler>,
 
 <img src="https://78.media.tumblr.com/8eb5cb46fd039b3edd709a03b42a88a9/tumblr_pfda5uIN6M1xfcnavo1_r2_1280.png" width="100%" alt="image">
 
-The event queue is maintained by an [`EventsManager`](https://github.com/maksmaisak/Saxion_Y2Q1_Project_Clients_Call/blob/master/Assets/_Own/Scripts/Utility/EventsBroadcasting/EventsManager.cs), a singleton under `DontDestroyOnLoad`. Whenever an event is fired, it either puts it on a queue to be delivered the next `FixedUpdate`, or delivers it immediately, based on its specified delivery type. If no delivery type was specified, it falls back to the default one, configurable in the inspector.
+The event queue is maintained by an [`EventsManager`](https://github.com/maksmaisak/Saxion_Y2Q1_Project_Clients_Call/blob/master/Assets/_Own/Scripts/Utility/EventsBroadcasting/EventsManager.cs), a singleton under `DontDestroyOnLoad`. Whenever an event is fired, it either puts it on the queue to be delivered the next `FixedUpdate`, or delivers it immediately, based on its specified delivery type. If no delivery type was specified, it falls back to the default one, configurable in the inspector.
 
 In order to receive events, an object must be registered with the events manager via `EventsManager.instance.Add(obj)`. To avoid doing that manually, scripts may inherit from [`MyBehaviour`](https://github.com/maksmaisak/Saxion_Y2Q1_Project_Clients_Call/blob/master/Assets/_Own/Scripts/Utility/EventsBroadcasting/MyBehaviour.cs) (derived from `MonoBehaviour`), which adds itself on `Awake`, and removes itself in `OnDestroy`.
 
