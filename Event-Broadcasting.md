@@ -1,4 +1,4 @@
-The game's global event broadcasting system provides a mechanism by which instances of a custom class may be delivered to all who subscribe to that class. Defining, subscribing to and posting events is extremely easy: 
+The game's global event broadcasting system provides a mechanism by which instances of a custom class may be delivered to all objects who subscribe to that class. Defining, subscribing to and posting events is extremely easy: 
 
 ```csharp
 public class OnExampleEvent : BroadcastEvent<OnExampleEvent> {}
